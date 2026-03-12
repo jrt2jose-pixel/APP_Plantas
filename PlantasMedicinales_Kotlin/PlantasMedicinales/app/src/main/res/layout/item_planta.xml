@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="2dp"
+    app:strokeColor="#F0F5F1"
+    app:strokeWidth="1dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <!-- IMAGEN -->
+        <ImageView
+            android:id="@+id/imgPlanta"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:scaleType="centerCrop"
+            android:background="@drawable/bg_image_rounded"
+            android:clipToOutline="true"/>
+
+        <!-- TEXTO -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                android:id="@+id/tvNombreComun"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#1A1A1A"
+                android:fontFamily="serif"/>
+
+            <TextView
+                android:id="@+id/tvNombreCientifico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nombre científico"
+                android:textSize="12sp"
+                android:textColor="#6B7280"
+                android:textStyle="italic"
+                android:layout_marginTop="2dp"/>
+
+            <!-- Descripción (solo visible en búsqueda) -->
+            <TextView
+                android:id="@+id/tvDescripcion"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textColor="#6B7280"
+                android:maxLines="2"
+                android:ellipsize="end"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+
+            <!-- CHIPS -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:gravity="center_vertical">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipCategoria"
+                    style="@style/Widget.Material3.Chip.Assist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Categoría"
+                    android:textSize="10sp"
+                    android:textAllCaps="true"
+                    app:chipBackgroundColor="#E8F5E9"
+                    app:chipStrokeWidth="0dp"
+                    android:textColor="#2D6A4F"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipBeneficio"
+                    style="@style/Widget.Material3.Chip.Assist"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Beneficio"
+                    android:textSize="10sp"
+                    android:textStyle="italic"
+                    app:chipBackgroundColor="#F5F5F5"
+                    app:chipStrokeWidth="0dp"
+                    android:textColor="#6B7280"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- FLECHA -->
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="#9DB5A0"
+            android:layout_marginStart="8dp"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores del diseño de Stitch -->
+    <color name="primary">#2D6A4F</color>
+    <color name="primary_dark">#1A3A20</color>
+    <color name="primary_light">#E8F5E9</color>
+    <color name="background">#F4F9F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="amber">#F5A623</color>
+    <color name="warning">#D97706</color>
+    <color name="warning_bg">#FFFBEB</color>
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="nav_selected">#2D6A4F</color>
+    <color name="nav_unselected">#9DB5A0</color>
+</resources>

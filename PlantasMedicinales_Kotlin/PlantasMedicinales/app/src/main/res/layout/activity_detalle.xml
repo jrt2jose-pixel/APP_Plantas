@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F9F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- HERO IMAGE -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp">
+
+            <ImageView
+                android:id="@+id/imgHero"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"/>
+
+            <!-- Overlay oscuro en la parte inferior -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:layout_gravity="bottom"
+                android:background="@drawable/gradient_overlay"/>
+
+            <!-- Botón Atrás -->
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/btnAtras"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="top|start"
+                app:srcCompat="@drawable/ic_arrow_back"
+                app:backgroundTint="#FFFFFF"
+                app:tint="#2D6A4F"
+                app:fabSize="mini"
+                app:elevation="4dp"/>
+
+            <!-- Botón Favorito -->
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/btnFavorito"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="top|end"
+                app:srcCompat="@drawable/ic_favorite_border"
+                app:backgroundTint="#FFFFFF"
+                app:tint="#2D6A4F"
+                app:fabSize="mini"
+                app:elevation="4dp"/>
+
+        </FrameLayout>
+
+        <!-- CONTENIDO BLANCO - se superpone sobre la imagen -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_rounded_top"
+            android:layout_marginTop="-24dp"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="100dp">
+
+            <!-- Nombre común -->
+            <TextView
+                android:id="@+id/tvNombreComun"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Manzanilla"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#2D6A4F"
+                android:fontFamily="serif"/>
+
+            <!-- Nombre científico -->
+            <TextView
+                android:id="@+id/tvNombreCientifico"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Matricaria chamomilla"
+                android:textSize="13sp"
+                android:textColor="#6B7280"
+                android:textStyle="italic"
+                android:layout_marginTop="2dp"/>
+
+            <!-- Chip categoría -->
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipCategoria"
+                style="@style/Widget.Material3.Chip.Assist"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="🌿 Digestivo"
+                app:chipBackgroundColor="#E8F5E9"
+                app:chipStrokeWidth="1dp"
+                app:chipStrokeColor="#2D6A4F"
+                android:textColor="#2D6A4F"/>
+
+            <!-- BENEFICIOS -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🍃  BENEFICIOS"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A20"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <LinearLayout
+                android:id="@+id/layoutBeneficios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+            <!-- DESCRIPCIÓN -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DESCRIPCIÓN"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A20"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <TextView
+                android:id="@+id/tvDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="14sp"
+                android:textColor="#374151"
+                android:lineSpacingMultiplier="1.6"/>
+
+            <!-- CÓMO USARLA -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="☕  CÓMO USARLA"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#1A3A20"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#EDF7F0">
+
+                <TextView
+                    android:id="@+id/tvFormaDeUso"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:textSize="13sp"
+                    android:textColor="#2D6A4F"
+                    android:lineSpacingMultiplier="1.5"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ADVERTENCIA -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="⚠️  ADVERTENCIA"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#D97706"
+                android:letterSpacing="0.08"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp"/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="0dp"
+                app:cardBackgroundColor="#FFFBEB"
+                app:strokeColor="#FCD34D"
+                app:strokeWidth="1dp">
+
+                <TextView
+                    android:id="@+id/tvContraindicaciones"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:textSize="13sp"
+                    android:textColor="#B45309"
+                    android:lineSpacingMultiplier="1.5"/>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- BOTÓN FLOTANTE INFERIOR -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnGuardarFavorito"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_gravity="bottom"
+        android:layout_margin="16dp"
+        android:text="💾 Guardar en favoritos"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:cornerRadius="16dp"
+        app:backgroundTint="#2D6A4F"/>
+
+</androidx.core.widget.NestedScrollView>
